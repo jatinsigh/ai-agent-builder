@@ -1,0 +1,63 @@
+
+html, body, #__next { height: 100%; }
+.sidebar {
+  width: 320px;           /* a bit wider so buttons wrap cleanly */
+  flex: 0 0 320px;        /* prevent shrinking */
+  border-right: 1px solid #eee;
+  padding: 12px;
+  background: #fff;
+  position: relative;
+  z-index: 10;            /* <-- key: above the ReactFlow canvas */
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;        /* wrap buttons to next line */
+  max-width: 100%;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+}
+
+.btn + .btn { margin-left: 0; } 
+
+.input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.toolbar { display:flex; gap:8px; align-items:center; }
+.badge { padding:2px 8px; background:#f5f5f5; border:1px solid #eee; border-radius:999px; font-size:12px; }
+
+.node-x {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  line-height: 16px;
+  font-size: 12px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  padding: 0;
+  z-index: 2; /* stays above handles */
+}
+.node-x:hover { background: #f6f6f6; }
+
+.input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; }
+.node-x {
+  position: absolute; top: -6px; right: -6px; width: 18px; height: 18px;
+  line-height: 16px; font-size: 12px; border-radius: 50%; border: 1px solid #ddd;
+  background: #fff; cursor: pointer; padding: 0; z-index: 2;
+}
+.node-x:hover { background: #f6f6f6; }
